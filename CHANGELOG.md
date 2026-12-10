@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- 注册应用子模块：`apps/qtcloud-read` → quanttide/qtcloud-read（阅读云，集体阅读平台）。领域名不变，仍为语用工程。
 - 注册工作档案：`data/profile` → quanttide-profile-of-pragmatic-engineering
 - 工作档案首批内容：`qtclass-lite/`、`qtconsult-lite/` 两个 lite 站点的文案语用走查
 - 领域改名：语言分析（`language-analysis`）→ 语用工程（`pragmatic-engineering`）。概述重写为「语言在实际使用情境中的意义与效果」；语境仓库随之更名为 `quanttide-context-of-pragmatic-engineering`。缩写与目录名仍为 `language`。

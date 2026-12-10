@@ -6,6 +6,7 @@
 
 ## 子模块
 
+- `apps/qtcloud-read`：阅读云——集体阅读平台（书籍、进度、笔记、共读）
 - `data/context`：语境
 - `data/profile`：工作档案
 

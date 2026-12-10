@@ -4,3 +4,6 @@
 [submodule "data/profile"]
 	path = data/profile
 	url = https://github.com/quanttide/quanttide-profile-of-pragmatic-engineering.git
+[submodule "apps/qtcloud-read"]
+	path = apps/qtcloud-read
+	url = https://github.com/quanttide/qtcloud-read.git
