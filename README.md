@@ -7,6 +7,7 @@
 ## 子模块
 
 - `data/context`：语境
+- `data/profile`：工作档案
 
 ## 许可
 
