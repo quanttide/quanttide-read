@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- 仓改名：`quanttide-language` → `quanttide-read`（平台名「阅读云」，仓 `apps/qtcloud-read`）。领域名不变，仍为语用工程（`pragmatic-engineering`）；领域清单缩写列随仓名改为 `read`。
 - 注册应用子模块：`apps/qtcloud-read` → quanttide/qtcloud-read（阅读云，集体阅读平台）。领域名不变，仍为语用工程。
 - 注册工作档案：`data/profile` → quanttide-profile-of-pragmatic-engineering
 - 工作档案首批内容：`qtclass-lite/`、`qtconsult-lite/` 两个 lite 站点的文案语用走查
