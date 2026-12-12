@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- 注册案例集子模块：`docs/gallery` → quanttide-gallery-of-pragmatic-engineering（语用工程案例集，MyST 站骨架）。
 - 注册手册子模块：`docs/handbook` → quanttide-handbook-of-pragmatic-engineering（语用工程手册，MyST 站骨架）。
 - 注册参考子模块：`data/library` → quanttide-library-of-pragmatic-engineering（语用工程参考，含参考范围与目录约定）。
 - 注册日志子模块：`data/journal` → quanttide-journal-of-pragmatic-engineering（语用工程日志，含目录约定与维护方法）。

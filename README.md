@@ -12,6 +12,7 @@
 - `data/library`：参考
 - `data/profile`：工作档案
 - `docs/handbook`：手册
+- `docs/gallery`：案例集
 
 ## 许可
 
