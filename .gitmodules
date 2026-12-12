@@ -7,3 +7,6 @@
 [submodule "apps/qtcloud-read"]
 	path = apps/qtcloud-read
 	url = https://github.com/quanttide/qtcloud-read.git
+[submodule "data/journal"]
+	path = data/journal
+	url = https://github.com/quanttide/quanttide-journal-of-pragmatic-engineering.git
