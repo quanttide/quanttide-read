@@ -11,6 +11,7 @@
 - `data/journal`：日志
 - `data/library`：参考
 - `data/profile`：工作档案
+- `docs/handbook`：手册
 
 ## 许可
 
